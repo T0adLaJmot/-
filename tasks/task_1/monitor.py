@@ -7,7 +7,7 @@ from common.models import FlowCounter, SourceRate
 
 class FlowRateTracker:
     def __init__(self):
-        # dpid -> (timestamp, {flow_id: (packets, bytes, duration)})
+        # dpid -> (timestamp, {flow_id: (packets, bytes, duration)}) 
         self._prev = {}
 
     def reset(self, dpid: int) -> None:
